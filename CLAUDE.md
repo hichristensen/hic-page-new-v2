@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). It deploys to GitHub Pages via GitHub Actions (see `.github/workflows/`) and was previously also configured for Netlify.
+This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). The live site at hichristensen.com is served by an Apache web server and updated by manual upload (see Deployment below). It is not deployed by GitHub Actions; GitHub Pages is not enabled and there is no deploy workflow. A leftover `netlify.toml` is from an earlier Netlify setup and is unused.
 
 Hugo version is pinned in `hugoblox.yaml` (`build.hugo_version`). The site uses Tailwind CSS via the `blox-tailwind` Hugo module.
 
@@ -59,8 +59,13 @@ Place the PDF as `content/publication/<slug>/paper.pdf` — it is served from th
 - `config/_default/hugo.yaml` — Base URL, language, permalink structure, taxonomy definitions
 - `config/_default/params.yaml` — Theme parameters, appearance, contact info
 - `config/_default/menus.yaml` — Navigation menu items
-- `hugoblox.yaml` — Hugo version pin and deploy target (`github-pages`)
+- `hugoblox.yaml` — Hugo version pin (its `github-pages` deploy target is a template default and is not used)
 
 ## Deployment
 
-Pushes to `main` trigger the GitHub Actions build workflow (`.github/workflows/`), which builds with Hugo and deploys to GitHub Pages. The Hugo version used in CI is read from `hugoblox.yaml`.
+Deployment is manual: build locally with `hugo --gc --minify` and upload the generated `public/` directory to the Apache server hosting hichristensen.com. Pushing to `main` does **not** update the live site.
+
+GitHub Actions workflows in `.github/workflows/`:
+
+- `build.yml` — Builds the site to validate pull requests (also runnable manually). It does not deploy.
+- `upgrade.yml` — Weekly scheduled job (Mondays) that runs the HugoBlox upgrade CLI via `pnpm dlx` and opens a PR with any updates. The repo has no `package.json`, so the pnpm version is pinned directly in the workflow.

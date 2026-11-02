@@ -44,7 +44,8 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@v6
         with:
-          package_json_path: ./package.json
+          # No package.json in this repo, so pin the pnpm version explicitly
+          version: 10
           run_install: false
 
       - name: Setup Go
