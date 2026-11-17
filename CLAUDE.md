@@ -6,7 +6,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). The live site at hichristensen.com is served by an Apache web server and updated by manual upload (see Deployment below). It is not deployed by GitHub Actions; GitHub Pages is not enabled and there is no deploy workflow. A leftover `netlify.toml` is from an earlier Netlify setup and is unused.
 
-Hugo version is pinned in `hugoblox.yaml` (`build.hugo_version`). The site uses Tailwind CSS via the `blox-tailwind` Hugo module.
+Hugo version is pinned in `hugoblox.yaml` (`build.hugo_version`). The theme is the Bootstrap-based `blox-bootstrap/v5` module (imported in `config/_default/module.yaml`), whose styles are SCSS. `go.mod` also lists `blox-tailwind`, but it is not imported and the site does not use it.
+
+### Build requirements
+
+- Hugo (Homebrew's `hugo` works; it may be newer than the version pinned in `hugoblox.yaml`)
+- **Dart Sass** on `PATH` — required to compile the theme's SCSS; without it the build fails with `TOCSS-DART ... You need to install Dart Sass`. Install with `brew install dart-sass` (Homebrew core; avoids the `sass/sass` tap, which needs the untrusted `dart-lang/dart` tap).
+
+Expect many Dart Sass deprecation warnings from the theme's vendored Bootstrap SCSS and some Hugo deprecation warnings (`.Site.LanguageCode`, `.Site.Data`); they come from the theme modules and do not fail the build.
 
 ## Commands
 
