@@ -4,16 +4,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). The live site at hichristensen.com is served by an Apache web server and updated by manual upload (see Deployment below). It is not deployed by GitHub Actions; GitHub Pages is not enabled and there is no deploy workflow. A leftover `netlify.toml` is from an earlier Netlify setup and is unused.
+This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). The live site at hichristensen.com is served by an Apache web server and updated by manual upload (see Deployment below). It is not deployed by GitHub Actions; GitHub Pages is not enabled and there is no deploy workflow. A leftover `netlify.toml` is from an earlier Netlify setup and is unused (the Netlify plugin module and its `_headers`/`_redirects` outputs have been removed).
 
-Hugo version is pinned in `hugoblox.yaml` (`build.hugo_version`). The theme is the Bootstrap-based `blox-bootstrap/v5` module (imported in `config/_default/module.yaml`), whose styles are SCSS. `go.mod` also lists `blox-tailwind`, but it is not imported and the site does not use it.
+Hugo version is pinned in `hugoblox.yaml` (`build.hugo_version`) and used by CI. The theme is the Bootstrap-based `blox-bootstrap/v5` module (imported in `config/_default/module.yaml`), whose styles are SCSS. Upstream HugoBlox no longer develops this theme (it moved to Tailwind in the HugoBlox "kit"), so it will not receive fixes for newer Hugo releases.
+
+### Local theme overrides (`layouts/`)
+
+Files under `layouts/` are copies of theme templates (from `blox-bootstrap/v5`, `blox-seo`, `blox-plugin-reveal`) patched to replace APIs deprecated in newer Hugo: `site.Data` → `hugo.Data`, `site.LanguageCode` → `site.Language.Locale`, `.Params.summary` → `.RawSummary`, `.IsNode` → `not .IsPage`, and `.Params.Lastmod`/`.Params.Date` → `.Lastmod`/`.Date`. They take precedence over the module versions. If Hugo reports a new deprecation in a theme template, copy that template into the same path under `layouts/` and patch it there.
 
 ### Build requirements
 
 - Hugo (Homebrew's `hugo` works; it may be newer than the version pinned in `hugoblox.yaml`)
 - **Dart Sass** on `PATH` — required to compile the theme's SCSS; without it the build fails with `TOCSS-DART ... You need to install Dart Sass`. Install with `brew install dart-sass` (Homebrew core; avoids the `sass/sass` tap, which needs the untrusted `dart-lang/dart` tap).
 
-Expect many Dart Sass deprecation warnings from the theme's vendored Bootstrap SCSS and some Hugo deprecation warnings (`.Site.LanguageCode`, `.Site.Data`); they come from the theme modules and do not fail the build.
+Expect many Dart Sass deprecation warnings from the theme's vendored Bootstrap SCSS and one `skipping template file ... sitemap.xml` warning from `blox-seo`; they come from the theme modules and do not fail the build. The build should otherwise have no Hugo deprecation warnings (check with `hugo --logLevel info`).
 
 ## Commands
 
@@ -74,5 +78,5 @@ Deployment is manual: build locally with `hugo --gc --minify` and upload the gen
 
 GitHub Actions workflows in `.github/workflows/`:
 
-- `build.yml` — Builds the site to validate pull requests (also runnable manually). It does not deploy.
-- `upgrade.yml` — Weekly scheduled job (Mondays) that runs the HugoBlox upgrade CLI via `pnpm dlx` and opens a PR with any updates. The repo has no `package.json`, so the pnpm version is pinned directly in the workflow.
+- `build.yml` — Builds the site (installs Go, Dart Sass, and the pinned Hugo) to validate pull requests; also runnable manually. It does not deploy.
+- `upgrade.yml` — Weekly scheduled job (Mondays) that runs the HugoBlox upgrade CLI. It fails every run (`Cannot migrate .../blox-bootstrap/v5 to github.com/HugoBlox/kit/...`) because the CLI cannot migrate the Bootstrap theme; it can be removed.
