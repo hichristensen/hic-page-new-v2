@@ -24,7 +24,7 @@ abstract: "We consider the problem of building an assistive robotic system that 
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: [cogrob]
+tags: [CogRob]
 categories: []
 featured: false
 

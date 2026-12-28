@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - Samarth Brahmbhatt
-- Heni Ben-Amor
+- Heni Ben Amor
 - Henrik I. Christensen
 tags: []
 categories: []

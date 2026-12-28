@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - J-K. Ryu
-- N. -Y. Chong
+- N. Y. Chong
 - H. I. Christensen
 tags: []
 categories: []

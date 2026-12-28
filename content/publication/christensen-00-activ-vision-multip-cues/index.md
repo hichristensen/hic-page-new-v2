@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - H. I. Christensen
-- J. O. Eklundh
+- J. -O. Eklundh
 tags: []
 categories: []
 date: '2000-05-01'

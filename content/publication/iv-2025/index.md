@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "MapGS: Generalizable Pretraining and Data Augmentation for Online Mapping via Novel View Synthesis"
-authors: [Hengyuan Zhang, David Paz, Yuliang Guo, Xinyu huang, Henrik Christensen and Liu Ren]
+authors: [Hengyuan Zhang, David Paz, Yuliang Guo, Xinyu Huang, Henrik Christensen and Liu Ren]
 date: 2025-03-30T16:45:13-07:00
 doi: ""
 

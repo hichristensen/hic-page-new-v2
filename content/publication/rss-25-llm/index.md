@@ -25,7 +25,7 @@ abstract: "Lane-topology prediction is a critical component of safe and reliable
 summary: ""
 
 tags: []
-categories: [avl]
+categories: [AVL]
 featured: false
 
 # Custom links (optional).

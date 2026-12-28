@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - A. Huaman
-- H. Ben-Amor
+- H. Ben Amor
 - H. I. Christensen
 tags: []
 categories: []

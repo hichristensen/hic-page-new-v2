@@ -25,7 +25,7 @@ abstract: "Developing generalist agents that can operate across diverse tasks, e
 summary: ""
 
 tags: []
-categories: [cogrob]
+categories: [CogRob]
 featured: false
 
 # Custom links (optional).
