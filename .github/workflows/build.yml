@@ -28,8 +28,13 @@ jobs:
       with:
         go-version: 'stable'
 
+    # Pinned to 1.x: the theme's Bootstrap SCSS does not compile with Dart Sass 2.
     - name: Install Dart Sass
-      run: sudo snap install dart-sass
+      env:
+        DART_SASS_VERSION: '1.109.0'
+      run: |
+        curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -xz -C "$RUNNER_TEMP"
+        echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
 
     - name: Read pinned Hugo version
       run: echo "HUGO_VERSION=$(yq '.build.hugo_version' hugoblox.yaml)" >> "$GITHUB_ENV"
