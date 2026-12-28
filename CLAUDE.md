@@ -15,7 +15,7 @@ Files under `layouts/` are copies of theme templates (from `blox-bootstrap/v5`, 
 ### Build requirements
 
 - Hugo (Homebrew's `hugo` works; it may be newer than the version pinned in `hugoblox.yaml`)
-- **Dart Sass** on `PATH` — required to compile the theme's SCSS; without it the build fails with `TOCSS-DART ... You need to install Dart Sass`. Install with `brew install dart-sass` (Homebrew core; avoids the `sass/sass` tap, which needs the untrusted `dart-lang/dart` tap).
+- **Dart Sass 1.x** on `PATH` (tested with 1.109.0) — required to compile the theme's SCSS; without it the build fails with `TOCSS-DART ... You need to install Dart Sass`. Do not use `brew install dart-sass`: it installs 2.x, which removed functions the theme's vendored Bootstrap uses (the build fails with `Undefined operation ...` or `<nil> can not be transformed`). Instead, download the 1.109.0 archive for your platform from the [Dart Sass releases](https://github.com/sass/dart-sass/releases/tag/1.109.0), unpack it, and symlink its `sass` script into a directory on `PATH`. CI pins the same version in `.github/workflows/build.yml`.
 
 Expect many Dart Sass deprecation warnings from the theme's vendored Bootstrap SCSS and one `skipping template file ... sitemap.xml` warning from `blox-seo`; they come from the theme modules and do not fail the build. The build should otherwise have no Hugo deprecation warnings (check with `hugo --logLevel info`).
 
