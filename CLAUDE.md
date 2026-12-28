@@ -79,4 +79,3 @@ Deployment is manual: build locally with `hugo --gc --minify` and upload the gen
 GitHub Actions workflows in `.github/workflows/`:
 
 - `build.yml` — Builds the site (installs Go, Dart Sass, and the pinned Hugo) to validate pull requests; also runnable manually. It does not deploy.
-- `upgrade.yml` — Weekly scheduled job (Mondays) that runs the HugoBlox upgrade CLI. It fails every run (`Cannot migrate .../blox-bootstrap/v5 to github.com/HugoBlox/kit/...`) because the CLI cannot migrate the Bootstrap theme; it can be removed.
