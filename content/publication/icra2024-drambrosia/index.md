@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "Robust Surgical Tool Tracking with Pixel-based Probabilities for Projected Geometric Primitives"
-authors: [Christopher D’Ambrosia, Florian Richter, Zih-Yun Chiu, Nikhil Shinde, Fei Liu, Henrik I. Christensen and Michael C. Yip]
+authors: [Christopher D’Ambrosia, Florian Richter, Zih-Yun Chiu, Nikhil Shinde, Fei Liu, Henrik I. Christensen, Michael C. Yip]
 date: 2024-05-20T12:55:11-07:00
 doi: ""
 

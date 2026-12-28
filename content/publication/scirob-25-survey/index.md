@@ -2,9 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "A review of learning-based dynamics models for robotic manipulation"
-authors: [Bo Ai and Stephen Tian and Haochen Shi and Yixuan Wang and
-                  Tobias Pfaff and Cheston Tan and Henrik I. Christensen and Hao
-                  Su and Jiajun Wu and Yunzhu Li ]
+authors: [Bo Ai, Stephen Tian, Haochen Shi, Yixuan Wang, Tobias Pfaff, Cheston Tan, Henrik I. Christensen, Hao Su, Jiajun Wu, Yunzhu Li]
 date: 2025-09-18T08:02:52+08:00
 doi: ""
 

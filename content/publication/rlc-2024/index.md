@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "A Recipe for Unbounded Data Augmentation in Visual Reinforcement Learning"
-authors: [A. Almuzairee, N. Hansen, and H. I. Christensen]
+authors: [A. Almuzairee, N. Hansen, H. I. Christensen]
 date: 2024-05-25T16:43:20-07:00
 doi: ""
 

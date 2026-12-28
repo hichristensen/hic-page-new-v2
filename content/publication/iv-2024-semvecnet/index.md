@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "SemVecNet: Generalizable Vector Map Generation for Arbitrary Sensor Configurations"
-authors: [N. Ranganatha, H. Zhang, S. Vankatramani, J-y. Liao and H.I. Christensen]
+authors: [N. Ranganatha, H. Zhang, S. Vankatramani, J-y. Liao, H.I. Christensen]
 date: 2024-04-27T11:29:10-07:00
 doi: ""
 

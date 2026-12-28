@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "US National Robotics Roadmap 2024"
-authors: [H. I. Christensen, J. Biswas, M. Buehler, T. Danko, M. Gini, P. Khargonekar, M. Mataric, A. Okamura, N. Papanikolopoulos, B. Smart, M. Tolley, H. Yanco, and W. Zhang]
+authors: [H. I. Christensen, J. Biswas, M. Buehler, T. Danko, M. Gini, P. Khargonekar, M. Mataric, A. Okamura, N. Papanikolopoulos, B. Smart, M. Tolley, H. Yanco, W. Zhang]
 date: 2024-04-27T13:47:42-07:00
 doi: ""
 
