@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "Autonomous Exploration and Mapping Payload Integrated on a Quadruped Robot"
-authors: [Raheema, Julian; Hess, Michael; Provost, Raymond C; Bilinski, Mark; Christensen, Henrik Iskov]
+authors: [Julian Raheema, Michael Hess, Raymond C Provost, Mark Bilinski, Henrik Iskov Christensen]
 date: 2024-12-12T11:17:29-08:00
 doi: ""
 

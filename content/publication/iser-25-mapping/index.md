@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "Real-Time Online Mapping for Autonomous Driving : Addressing Sensor Generalization and Dynamic Map Updates in Campus Environments"
-authors: [Zihan Zhang, Abhijit Ravichandran, Pragnya Korti, Luobin Wang and Henrik Iskov Christensen]
+authors: [Zihan Zhang, Abhijit Ravichandran, Pragnya Korti, Luobin Wang, Henrik Iskov Christensen]
 date: 2025-06-08T15:01:04+08:00
 doi: ""
 

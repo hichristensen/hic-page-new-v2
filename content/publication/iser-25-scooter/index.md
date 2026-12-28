@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "Light-Weight Autonomous Driving Scooter for Urban Micro-Mobility"
-authors: [Chenghao Li, Tong Shen, Seth Farrell and Henrik Christensen]
+authors: [Chenghao Li, Tong Shen, Seth Farrell, Henrik Christensen]
 date: 2025-06-08T15:13:54+08:00
 doi: ""
 

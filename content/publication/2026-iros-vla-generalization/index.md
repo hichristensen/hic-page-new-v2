@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "Enhancing Generalization in Vision–Language–Action Models by Preserving Pretrained Representations"
-authors: [Shresth Grover, Akshay Gopalkrishnan, Bo Ai, Henrik I. Christensen, Hao Su, and Xuanlin Li]
+authors: [Shresth Grover, Akshay Gopalkrishnan, Bo Ai, Henrik I. Christensen, Hao Su, Xuanlin Li]
 date: 2026-08-07T20:44:00-07:00
 doi: ""
 

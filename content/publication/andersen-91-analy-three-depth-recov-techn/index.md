@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - Claus Siggaard Andersen
-- and Jan Juul Sørensen
+- Jan Juul Sørensen
 - Henrik I. Christensen
 tags: []
 categories: []

@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "SD++: Enhancing Standard Definition Maps by Incorporating Road Knowledge using LLMs"
-authors: [Hitvarth Diwanji, Jing-Yan Liao, Akshar Tumu, Henrik I. Christensen, Marcell Vazquez-Chanlatte and Chikao Tsuchiya]
+authors: [Hitvarth Diwanji, Jing-Yan Liao, Akshar Tumu, Henrik I. Christensen, Marcell Vazquez-Chanlatte, Chikao Tsuchiya]
 date: 2025-04-01T19:39:41-07:00
 doi: ""
 
