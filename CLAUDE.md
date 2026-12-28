@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). The live site at hichristensen.com is served by an Apache web server and updated by manual upload (see Deployment below). It is not deployed by GitHub Actions; GitHub Pages is not enabled and there is no deploy workflow. A leftover `netlify.toml` is from an earlier Netlify setup and is unused (the Netlify plugin module and its `_headers`/`_redirects` outputs have been removed).
+This is Henrik I Christensen's academic CV website, built with [Hugo](https://gohugo.io/) and the [HugoBlox Academic CV template](https://hugoblox.com/). The live site at hichristensen.com is served by an Apache web server and updated by manual upload (see Deployment below). It is not deployed by GitHub Actions; GitHub Pages is not enabled and there is no deploy workflow.
 
 Hugo version is pinned in `hugoblox.yaml` (`build.hugo_version`) and used by CI. The theme is the Bootstrap-based `blox-bootstrap/v5` module (imported in `config/_default/module.yaml`), whose styles are SCSS. Upstream HugoBlox no longer develops this theme (it moved to Tailwind in the HugoBlox "kit"), so it will not receive fixes for newer Hugo releases.
 
@@ -70,7 +70,7 @@ Place the PDF as `content/publication/<slug>/paper.pdf` — it is served from th
 - `config/_default/hugo.yaml` — Base URL, language, permalink structure, taxonomy definitions
 - `config/_default/params.yaml` — Theme parameters, appearance, contact info
 - `config/_default/menus.yaml` — Navigation menu items
-- `hugoblox.yaml` — Hugo version pin (its `github-pages` deploy target is a template default and is not used)
+- `hugoblox.yaml` — Hugo version pin (deploy target is `none`; deployment is manual)
 
 ## Deployment
 
@@ -79,4 +79,3 @@ Deployment is manual: build locally with `hugo --gc --minify` and upload the gen
 GitHub Actions workflows in `.github/workflows/`:
 
 - `build.yml` — Builds the site (installs Go, Dart Sass, and the pinned Hugo) to validate pull requests; also runnable manually. It does not deploy.
-- `upgrade.yml` — Weekly scheduled job (Mondays) that runs the HugoBlox upgrade CLI. It fails every run (`Cannot migrate .../blox-bootstrap/v5 to github.com/HugoBlox/kit/...`) because the CLI cannot migrate the Bootstrap theme; it can be removed.
