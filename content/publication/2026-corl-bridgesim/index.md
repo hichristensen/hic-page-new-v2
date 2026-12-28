@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "BridgeSim: Unveiling the OL-CL Gap in End-to-End Autonomous Driving"
-authors: [Seth Z. Zhao, Luobin Wang, Hongwei Ruan, Yuxin Bao, Yilan Chen, Ziyang Leng, Abhijit Ravichandran, Honglin He, Zewei Zhou, xu han, Abhishek Peri, Zhiyu Huang, Pranav Desai, Henrik I Christensen, Jiaqi Ma, Bolei Zhou]
+authors: [Seth Z. Zhao, Luobin Wang, Hongwei Ruan, Yuxin Bao, Yilan Chen, Ziyang Leng, Abhijit Ravichandran, Honglin He, Zewei Zhou, Xu Han, Abhishek Peri, Zhiyu Huang, Pranav Desai, Henrik I Christensen, Jiaqi Ma, Bolei Zhou]
 date: 2026-09-04T20:56:23+02:00
 doi: ""
 

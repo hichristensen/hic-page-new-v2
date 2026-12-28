@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - Ana Huaman Quispe
-- Heni Ben-Amor
+- Heni Ben Amor
 - Henrik Christensen
 tags: []
 categories: []

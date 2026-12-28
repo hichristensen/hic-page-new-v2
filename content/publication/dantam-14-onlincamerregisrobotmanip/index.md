@@ -6,7 +6,7 @@ subtitle: ''
 summary: ''
 authors:
 - N. Dantam
-- H. Ben-Amor
+- H. Ben Amor
 - H. Christensen
 - M. Stilman
 tags: []

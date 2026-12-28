@@ -5,7 +5,7 @@ title: "Five papers at 10th Annual Conference on Robot Learning"
 subtitle: ""
 summary: ""
 authors: [Henrik Christensen, et. al.]
-tags: [Conference, Papers]
+tags: [conference, Papers]
 categories: []
 date: 2026-09-04T21:34:59+02:00
 lastmod: 2026-09-04T21:34:59+02:00

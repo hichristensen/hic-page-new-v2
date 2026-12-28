@@ -2,7 +2,7 @@
 # Documentation: https://docs.hugoblox.com/managing-content/
 
 title: "SMART: Advancing Scalable Map Priors for Driving Topology Reasoning"
-authors: [Junjie Ye , David Paz , Hengyuan Zhang , Yuliang Guo , Xinyu Huang , Henrik Iskov Christensen , Yue Wang , Liu  Ren]
+authors: [Junjie Ye , David Paz , Hengyuan Zhang , Yuliang Guo , Xinyu Huang , Henrik Iskov Christensen , Yue Wang , Liu Ren]
 date: 2025-02-01T13:50:57-08:00
 doi: ""
 
